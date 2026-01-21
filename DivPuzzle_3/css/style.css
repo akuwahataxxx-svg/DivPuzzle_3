@@ -1,0 +1,68 @@
+.clearfix::after{
+   content: "";
+   display: block;
+   clear: both;
+}
+.red{
+  background-color: #ff0000;
+  width: 400px;
+  height: 100px;
+}
+.box{
+  float: left;
+}
+.green{
+  background-color: #00ff1e;
+  width: 150px;
+  height: 250px;
+  float: left;
+}
+.kiiro{
+  background-color: #ffe600;
+  width: 400px;
+  height: 100px;
+}
+.tya{
+  background-color: #8c2727;
+  width: 250px;
+  height: 250px;
+  float: left;
+}
+.siro_header{
+  background-color: #ffffff;
+  float: right;
+  margin-top: 20px;
+  margin-right: 20px;
+  width: 160px;
+  height: 60px;
+}
+.purple{
+  margin-top: 10px;
+  margin-right: 10px;
+  width: 40px;
+  height: 40px;
+  background-color: #a9004b;
+  float: right;
+}
+.siro_main{
+  background-color: #ffffff;
+  float: left;
+  margin-top: 40px;
+  margin-left: 40px;
+  width: 150px;
+  height: 50px;
+}
+.siro_main2{
+  background-color: #ffffff;
+  float: left;
+  margin-top: 10px;
+  margin-left: 40px;
+  width: 150px;
+  height: 50px;
+}
+.orange{
+  margin: 5px;
+  width: 140px;
+  height: 40px;
+  background: #ff863f;
+}
