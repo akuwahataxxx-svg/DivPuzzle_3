@@ -30,38 +30,42 @@
 }
 .siro_header{
   background-color: #ffffff;
-  float: right;
-  margin-top: 20px;
-  margin-right: 20px;
-  width: 160px;
-  height: 60px;
+  position: relative;
+  top: 20px;
+  left: 220px;
+  width: 140px;
+  height: 40px;
+  padding: 10px;
 }
 .purple{
-  margin-top: 10px;
   margin-right: 10px;
   width: 40px;
   height: 40px;
   background-color: #a9004b;
-  float: right;
+  float: left;
+}
+.purple:last-child{
+  margin-right: 0px;
 }
 .siro_main{
   background-color: #ffffff;
   float: left;
-  margin-top: 40px;
-  margin-left: 40px;
-  width: 150px;
-  height: 50px;
+  position: relative;
+  top: 40px;
+  left: 40px;
+  width: 140px;
+  height: 40px;
+  padding: 5px;
 }
 .siro_main2{
-  background-color: #ffffff;
-  float: left;
-  margin-top: 10px;
-  margin-left: 40px;
-  width: 150px;
-  height: 50px;
+  top: 50px;
 }
+
+.siro_main3{
+  top: 60px;
+}
+
 .orange{
-  margin: 5px;
   width: 140px;
   height: 40px;
   background: #ff863f;
