@@ -50,21 +50,19 @@
 .siro_main{
   background-color: #ffffff;
   float: left;
-  position: relative;
-  top: 40px;
-  left: 40px;
   width: 140px;
   height: 40px;
   padding: 5px;
+  margin-bottom: 10px;
 }
-.siro_main2{
-  top: 50px;
+.siro_main:last-child{
+  margin-bottom: 0px;
 }
-
-.siro_main3{
-  top: 60px;
+.position{
+  position: relative;
+  top: 40px;
+  left: 40px;
 }
-
 .orange{
   width: 140px;
   height: 40px;
