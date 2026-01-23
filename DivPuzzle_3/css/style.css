@@ -46,7 +46,6 @@
 }
 .siro_main{
   background-color: #ffffff;
-  float: left;
   margin-top: 40px;
   margin-left: 40px;
   width: 150px;
@@ -65,4 +64,5 @@
   width: 140px;
   height: 40px;
   background: #ff863f;
+
 }
